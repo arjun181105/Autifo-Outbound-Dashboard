@@ -1,0 +1,7 @@
+{
+  "name": "Autifo Outbound Dashboard",
+  "description": "Professional-grade cold calling OS for managing leads, demos, and commissions with time-zone routing and AI-assisted scripting.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
